@@ -1,134 +1,92 @@
+<img src="./header.svg" width="100%" alt="Muskan Maurya, Frontend Developer" />
+
 # Hey, I'm Muskan Maurya 👋
 
 ### Frontend Developer | React • JavaScript • TypeScript
 
-I'm a recent BCA graduate passionate about building interactive, user-focused web applications and turning ideas into practical products.
+I'm a recent BCA graduate from Naraina College of Engineering & Technology, who builds web apps with React and enjoys learning through projects.
 
-- 🎓 BCA Graduate — 2026
-- ⚛️ Focused on frontend development and product engineering.
-- 🔌 Experience building interactive interfaces and integrating REST APIs.
-- 🤖 Interested in AI-powered web applications.
-- 🌱 Always exploring better ways to build maintainable and scalable applications.
+- 🎓 BCA Graduate, 2026
+- 💻 Interested in frontend development and product engineering
+- ⚛️ Working with React, JavaScript and TypeScript
+- 🤖 Interested in AI-powered applications
+- 🌱 Improving through hands-on projects
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend Development**
-- JavaScript (ES6+)
-- TypeScript
-- React.js
-- Next.js
-- HTML5 & CSS3
-- Tailwind CSS
+**Frontend**
 
-**APIs & Integration**
-- REST APIs
-- Gemini API
-- iTunes API
-- Weather API
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind" alt="JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Tailwind CSS" />
 
-**Tools & Workflow**
-- Git & GitHub
-- Vite
-- Figma
-- VS Code
-- Bun
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vite,bun" alt="Git, GitHub, VS Code, Vite, Bun" />
+
+**APIs:** REST APIs · Gemini API · iTunes API · Weather API
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎧 1. Emotune — AI-Powered Mood-Based Music Recommendation
+### 🎧 Emotune: Mood-Based Music Recommendation
 
-[View Repository](https://github.com/muskanm07/emotune)
+- Mood interpretation using the Gemini API
+- Music recommendations through the iTunes API
+- Music previews and mood history
+- Responsive user interface
 
-An interactive music recommendation application that interprets users' moods through natural language and suggests songs that match their feelings.
+**Tech Stack:** `React` `JavaScript` `Tailwind CSS` `Gemini API` `iTunes API`
 
-**Key Features**
-- 🧠 AI-powered mood interpretation using Gemini API.
-- 🎵 Music discovery through iTunes API.
-- ▶️ Embedded music previews.
-- 💾 Mood and search history.
-- 🛡️ Rate-limit protection.
-- 📱 Responsive and interactive interface.
+**[🌐 Live Demo](https://emotune-mood.netlify.app)** · **[📂 GitHub Repository](https://github.com/muskanm07/emotune)**
 
-**Tech Stack:** React • JavaScript • Tailwind CSS • Gemini API • iTunes API
+### 🌦️ Climora: Weather Application
 
----
+- Five-day weather forecast
+- Dynamic weather-based backgrounds
+- URL-based city routing
+- Search history using localStorage
+- Responsive interface
 
-### 🌦️ 2. Climora — Weather Application
+**Tech Stack:** `React` `JavaScript` `Vite` `Tailwind CSS` `Weather API`
 
-[View Repository](https://github.com/muskanm07/climora-weather-app)
-
-A weather application designed to make checking weather conditions more engaging through dynamic visuals and a clean, responsive interface.
-
-**Key Features**
-- 🌤️ Five-day weather forecast.
-- 🎥 Dynamic weather-based backgrounds.
-- 🔗 URL-based city routing.
-- 💾 Persistent search history.
-- 📍 Last-viewed weather saved locally.
-- 📱 Responsive user interface.
-
-**Tech Stack:** React • JavaScript • Vite • Tailwind CSS • Weather API • localStorage
+**[🌐 Live Demo](https://climora-by-muskan.netlify.app)** · **[📂 GitHub Repository](https://github.com/muskanm07/climora-weather-app)**
 
 ---
 
-## 💻 Professional Experience
+## 💼 Development Experience
 
-### Frontend Developer — Walke Innovation Pvt. Ltd.
-**September 2026 – December 2026**
+**Walke Innovation Pvt. Ltd.** · September 2026 – December 2026
 
-Worked on ItzMe, a real-world product involving web and mobile applications.
+Worked on ItzMe, a product with web and mobile applications.
 
-- Contributed to frontend feature development.
-- Worked with React, Next.js and TypeScript.
-- Gained experience understanding and navigating existing codebases.
-- Worked with API integrations and collaborative development workflows.
-- Participated in product development and implementation.
+- Contributed to frontend feature development
+- Worked with React, Next.js and TypeScript
+- Gained experience navigating existing codebases
+- Worked with API integrations and collaborative development workflows
 
 ---
 
-## 🤝 Open Source Contributions
+## 🔭 Current Focus
 
-### GirlScript Summer of Code 2026 Contributor
+- Going deeper with TypeScript and Next.js
+- Designing cleaner, reusable component structures
+- Handling API data well in React apps
 
-Contributed to open-source development, collaborating with developers and gaining practical experience with community-driven projects.
+## 🤝 Open Source
 
----
+**GirlScript Summer of Code 2026 Contributor**
 
-## 💡 Technical Focus
+Interested in collaborating on open-source projects, learning from developers and contributing to the developer community.
 
-Interested in building responsive, maintainable and user-focused web applications.
+## 🎯 Interests
 
-- Component-based frontend architecture.
-- Reusable UI development.
-- REST API integration and dynamic interfaces.
-- Responsive web design.
-- Debugging and problem-solving.
-- Git-based collaboration and development workflows.
+Frontend Engineering • Product Development • AI Applications • Open Source
 
----
-
-## 🎯 Areas of Interest
-
-- Frontend Engineering
-- React.js & Next.js Development
-- Product Development
-- AI-powered Web Applications
-- Open-source Collaboration
-
----
-
-## 📫 Let's Connect
+## 📫 Connect With Me
 
 - **GitHub:** [@muskanm07](https://github.com/muskanm07)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/muskan-maurya-1344202b/)
-- **Email:** muskanmaurya553@gmail.com
-
----
-
-> I enjoy building, breaking, debugging and understanding how things work.
-
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/muskan-maurya-1344202b2)
+- **Email:** [muskanmaurya553@gmail.com](mailto:muskanmaurya553@gmail.com)
 `console.log("Always building. Always improving. 🚀");`
